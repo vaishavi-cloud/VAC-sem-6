@@ -29,7 +29,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <!DOCTYPE html>
 <html>
 <head>
-<title>Attendance System</title>
+<title>Student Attendance System</title>
 
 <style>
 body {
@@ -148,7 +148,7 @@ while ($row = $result->fetch_assoc()) {
 <!-- REPORT DISPLAY -->
 <?php if ($report): ?>
 <div class="report">
-<h3>Student Report</h3>
+<h3>Student Attendance Report</h3>
 <p><b>Name:</b> <?php echo $report['name']; ?></p>
 <p><b>Subject:</b> <?php echo $report['subject_name']; ?></p>
 <p><b>Attendance:</b> <?php echo $report['attendance']; ?>%</p>
